@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "lugar": "Nossa praça",
+    "titulo": "Dia 31",
+    "data": "31/07/2024",
+    "descricao": "Nem precisa de uma descricao, top dias da minha vidinha.",
+    "lat": -23.219245268552793,
+    "lng": -45.88897246372195,
+    "destaque": true
+  },
+  {
+    "id": 2,
+    "lugar": "UNIFESP",
+    "titulo": "Estudar pacas",
+    "data": "-",
+    "descricao": "Nossa faculdadeee",
+    "lat": -23.16373560070787,
+    "lng": -45.79315345895665
+  },
+  {
+    "id": 3,
+    "lugar": "Alpha Lumen",
+    "titulo": "A gente se conheceu!!",
+    "data": "-",
+    "descricao": "-",
+    "lat": -23.19875701770128,
+    "lng": -45.906883118473964
+  },
+  {
+    "id": 4,
+    "lugar": "Parque Capivari",
+    "titulo": "Campos do Jordao!!",
+    "data": "13/07/2025",
+    "descricao": "Foi muito legal o teleferico, ok?",
+    "lat": -22.717712900519913,
+    "lng": -45.56609224547458
+  },
+  {
+    "id": 5,
+    "lugar": "Casa Bibi",
+    "titulo": "Sua casaaa",
+    "data": "-",
+    "descricao": "-",
+    "lat": -23.173492870876355,
+    "lng": -45.79519182328768
+  },
+  {
+    "id": 6,
+    "lugar": "Vale Sul",
+    "titulo": "Melhor cinema",
+    "data": "-",
+    "descricao": "-",
+    "lat": -23.21536035766077,
+    "lng": -45.89166085710782
+  },
+  {
+    "id": 7,
+    "lugar": "Espaco UNIMED",
+    "titulo": "Teatro do Greg",
+    "data": "27/01/2026",
+    "descricao": "MUITO BOM",
+    "lat": -23.527817274111126,
+    "lng": -46.66785176079449
+  },
+  {
+    "id": 8,
+    "lugar": "Vicentina",
+    "titulo": "SANATORIO",
+    "data": "-",
+    "descricao": "Voce prefere esse ou o SDU?",
+    "lat": -23.197748613464377,
+    "lng": -45.89649897799194
+  },
+  {
+    "id": 9,
+    "lugar": "Santos Dumont",
+    "titulo": "Ainda com trauma desse",
+    "data": "-",
+    "descricao": "-",
+    "lat": -23.20029670801279,
+    "lng": -45.891292623292436
+  },
+  {
+    "id": 10,
+    "lugar": "Thermas SJC",
+    "titulo": "Muita AGUA",
+    "data": "-",
+    "descricao": "A gente ainda nao testou o toboagua novo",
+    "lat": -23.19990892408548,
+    "lng": -45.91450227799201
+  }
+]
